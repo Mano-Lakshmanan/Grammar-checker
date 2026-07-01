@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Grammar Checker</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Grammar Checker</h1>
+
+    <textarea
+        id="inputText"
+        placeholder="Type or paste your text here..."
+    ></textarea>
+
+    <button id="checkBtn">
+        Check Grammar
+    </button>
+
+    <div class="loading" id="loading">
+        Checking grammar...
+    </div>
+
+    <div class="result">
+
+        <h2>Corrected Text</h2>
+        <pre id="correctedText"></pre>
+
+        <h2>Grammar Explanation</h2>
+        <pre id="grammarExplanation"></pre>
+
+        <h2>Vocabulary Suggestions</h2>
+        <pre id="vocabularySuggestions"></pre>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
